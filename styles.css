@@ -1,0 +1,258 @@
+:root {
+    --verde-principal: #1b5e20;
+    --verde-claro: #2e7d32;
+    --branco-suave: #f9f9f9;
+    --vermelho-detalhe: #b71c1c;
+    --cinza-texto: #444;
+    --sombra-suave: rgba(0, 0, 0, 0.08);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background: var(--branco-suave);
+    color: var(--cinza-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container, 
+.login-container {
+    width: 90%;
+    max-width: 900px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px var(--sombra-suave);
+    padding: 30px;
+    text-align: center;
+}
+
+
+h1, h2 {
+    color: var(--verde-principal);
+    margin-bottom: 20px;
+}
+
+
+
+p {
+    color: var(--cinza-texto);
+}
+
+
+.btn,
+.login-button {
+    display: inline-block;
+    background: var(--verde-principal);
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+
+
+
+.btn:hover,
+.login-button:hover {
+    background: var(--verde-claro);
+}
+
+
+.btn-danger {
+    background: var(--vermelho-detalhe);
+}
+
+.btn-danger:hover {
+    background: #9b1a1a;
+}
+
+.login-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px var(--sombra-suave);
+    padding: 30px 40px;
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+}
+
+.login-card h1 {
+    color: var(--verde-principal);
+    margin-bottom: 25px;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: var(--verde-principal);
+}
+
+.form-group input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 5px;
+    transition: border 0.2s ease;
+}
+
+.form-group input:focus {
+    border-color: var(--verde-claro);
+    outline: none;
+}
+
+.login-footer {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.login-footer a {
+    color: var(--verde-principal);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: var(--verde-principal);
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f1f8f2;
+}
+
+.message {
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.success {
+    background: #e8f5e9;
+    color: var(--verde-principal);
+    border: 1px solid var(--verde-claro);
+}
+
+.error-message {
+    background: #fdecea;
+    color: var(--vermelho-detalhe);
+    border: 1px solid #f5c6cb;
+}
+
+.dashboard-card {
+    background: var(--verde-claro);
+    color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    display: inline-block;
+    min-width: 260px;
+    text-align: center;
+    box-shadow: 0 3px 10px var(--sombra-suave);
+}
+
+.dashboard-card h2 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+.dashboard-card p {
+    font-size: 1.1em;
+    margin-top: 5px;
+    color: #e0f2e9;
+}
+
+.links {
+    margin-top: 30px;
+}
+
+canvas {
+    margin-top: 40px;
+    max-width: 100%;
+}
+
+
+
+@media (max-width: 768px) {
+    .container, .login-card {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    .btn, .login-button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+
+
+.topo-site {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--verde-principal);
+    padding: 20px 10px;
+    color: white;
+    box-shadow: 0 3px 10px var(--sombra-suave);
+    border-radius: 12px 12px 12px 12px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+
+.logo-palmeiras {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+
+.titulo-site {
+    color: white;
+    font-size: 1.8em;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
